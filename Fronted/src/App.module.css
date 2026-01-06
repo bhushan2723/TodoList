@@ -1,0 +1,39 @@
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 40px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.main {
+  padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 25px;
+    margin: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  body {
+    padding: 10px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .container {
+    background: #1a1a1a;
+    color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  }
+}

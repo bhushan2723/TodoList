@@ -1,0 +1,12 @@
+.container {
+  margin-top: 20px;
+}
+
+
+.emptyState {
+  text-align: center;
+  padding: 40px;
+  color: #aaaaaa;
+  background: #1e1e1e;
+  border-radius: 8px;
+}
